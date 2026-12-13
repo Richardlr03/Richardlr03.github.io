@@ -1,7 +1,6 @@
-import { ButtonLink, IconLink, buttonClass } from '../components/ButtonLink';
+import { ButtonLink, IconLink } from '../components/ButtonLink';
 import { Icon } from '../components/Icon';
-import { RichText } from '../components/RichText';
-import { cv, identity } from '../data/content';
+import { cvUrl, identity } from '../data/content';
 
 export function Hero() {
   return (
@@ -30,35 +29,18 @@ export function Hero() {
 
       <div className="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs md:gap-gutter-md md:pt-gutter-sm">
         <ButtonLink href="#projects" label="View projects" size="lg" />
-        {cv.available ? (
-          <ButtonLink
-            href={cv.url}
-            label="Download CV"
-            icon="document"
-            variant="secondary"
-            size="lg"
-          />
-        ) : (
-          <button
-            type="button"
-            disabled
-            aria-describedby="cv-note"
-            className={`${buttonClass({ variant: 'secondary', size: 'lg' })} pointer-events-none opacity-60`}
-          >
-            <Icon name="document" className="size-4" />
-            Download CV
-          </button>
-        )}
+        <ButtonLink
+          href={cvUrl}
+          label="Download CV"
+          icon="document"
+          variant="secondary"
+          size="lg"
+        />
         <div className="flex gap-gutter-sm">
           <IconLink href={identity.github} label="GitHub" icon="github" />
           <IconLink href={identity.linkedin} label="LinkedIn" icon="linkedin" />
         </div>
       </div>
-      {!cv.available && (
-        <p id="cv-note" className="text-body-sm">
-          CV: <RichText>{cv.note}</RichText>
-        </p>
-      )}
     </section>
   );
 }

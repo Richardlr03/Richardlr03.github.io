@@ -86,12 +86,8 @@ export const identity = {
   linkedin: 'https://linkedin.com/in/li-zhang-tam/',
 };
 
-export const cv = {
-  url: '/cv.pdf',
-  /** Set to true once public/cv.pdf exists and contains no phone number or email address. */
-  available: false,
-  note: '(TODO: export a version WITHOUT phone/email for the public site)',
-};
+/** Public copy only: it must never contain a phone number or email address. */
+export const cvUrl = '/cv.pdf';
 
 export const highlights: Highlight[] = [
   { value: '92.1 WAM', label: 'High Distinction' },
@@ -190,7 +186,7 @@ export const societies: Society[] = [
     roles: [
       { title: 'Co-President', dates: 'Sep 2026 – present', current: true },
       {
-        title: 'Competition Events Director',
+        title: 'Competition Events Coordinator',
         dates: 'Mar 2026 – Aug 2026',
       },
       { title: 'Undergraduate Representative', dates: 'Sep 2025 – Apr 2026' },
@@ -291,8 +287,7 @@ export const about = {
     "I'm particularly passionate about backend engineering and the potential of decentralised finance (DeFi). Long term, I want to combine my technical skills with my love of sport to create a next-generation sports platform.",
     "I'm always keen to collaborate on impactful projects or talk about the future of Web3. Let's connect!",
   ],
-  /** Real portrait in /public, e.g. { src: '/portrait.webp', alt: 'Portrait of Richard Tam' }. */
-  photo: undefined as { src: string; alt: string } | undefined,
+  photo: { src: '/portrait.webp', alt: 'Portrait of Richard Tam' },
 };
 
 export const contact = {

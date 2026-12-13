@@ -12,7 +12,7 @@
 - Links:
   - GitHub: https://github.com/Richardlr03
   - LinkedIn: https://linkedin.com/in/li-zhang-tam/
-  - CV: /cv.pdf (TODO: export a version WITHOUT phone/email for the public site)
+  - CV: /cv.pdf (public version, without phone/email)
 
 ## Highlights (stat cards)
 - 92.1 WAM — High Distinction
@@ -65,7 +65,7 @@
 - Impact line: Undergraduate Rep → Co-President in 12 months
 - Roles (most recent first):
   - Co-President — Sep 2026 – present (CURRENT)
-  - Competition Events Director — Mar 2026 – Aug 2026
+  - Competition Events Coordinator — Mar 2026 – Aug 2026
   - Undergraduate Representative — Sep 2025 – Apr 2026
 - Bullets:
   - Lead a society of 5,000+ members as Co-President, organising a team of 60 executives and committee members.
