@@ -1,5 +1,4 @@
 import { ButtonLink } from '../components/ButtonLink';
-import { RichText } from '../components/RichText';
 import { Section } from '../components/Section';
 import { TagList } from '../components/TagList';
 import { projects, type Project } from '../data/content';
@@ -58,29 +57,17 @@ function ProjectCard({ project }: { project: Project }) {
         </dl>
         <TagList items={project.tags} label="Technologies and skills" />
         <footer className="mt-auto flex flex-wrap items-center gap-gutter-sm pt-gutter-sm">
-          {project.liveUrl && (
+          {project.links.map(({ label, url }, i) => (
             <ButtonLink
-              href={project.liveUrl}
-              label="Live"
-              context={`site for ${project.name}`}
-              trailingIcon="arrow"
+              key={url}
+              href={url}
+              label={label}
+              context={`link for ${project.name}`}
+              trailingIcon={i === 0 ? 'arrow' : undefined}
+              variant={i === 0 ? 'primary' : 'secondary'}
               size="sm"
             />
-          )}
-          {project.codeUrl && (
-            <ButtonLink
-              href={project.codeUrl}
-              label="Code"
-              context={`for ${project.name}`}
-              variant="secondary"
-              size="sm"
-            />
-          )}
-          {project.linkNote && (
-            <p className="text-body-sm">
-              <RichText>{project.linkNote}</RichText>
-            </p>
-          )}
+          ))}
         </footer>
       </div>
     </article>

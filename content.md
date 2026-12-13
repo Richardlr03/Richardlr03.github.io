@@ -15,7 +15,7 @@
   - CV: /cv.pdf (TODO: export a version WITHOUT phone/email for the public site)
 
 ## Highlights (stat cards)
-- 92.5 WAM — High Distinction (TODO: confirm 92.5 vs 92.1)
+- 92.1 WAM — High Distinction
 - 1st at USYD · Top 20 overall — ICPC South Pacific Preliminary 2025
 - 220 participants — co-organised the first SYNCS × SCPC Programming Competition
 - 2 software engineering internships
@@ -47,28 +47,29 @@
 - Problem: Running fair elections with different voting systems usually means different tools and manual tallying.
 - What I built: A full-stack voting platform supporting 5 election systems with configurable rules, deterministic ballot-tallying algorithms in Python/Flask, and a normalised 10-table MySQL schema.
 - Result: Independently deployed and maintained live in production; responsive UI tested with 5 users.
-- Live: https://votora.me/
-- Code: TODO (GitHub repo link)
+- Live: https://www.votora.me/
+- Code: https://github.com/Richardlr03/Votora
 - Tags: Python, Flask, MySQL, Bootstrap, JavaScript, Render
 
 ### Finvolution — USYD Game Jam 2026
 - Problem: Build a complete, fun game from scratch in 72 hours.
 - What I built: One of 3 programmers on a fishing-themed game; implemented the UI and core gameplay logic in Godot.
 - Result: Won "Best Fishing Game".
-- Links: TODO (itch.io / GitHub link)
+- itch.io: https://richardlr03.itch.io/finvolution
 - Tags: Godot, GDScript, Game jam, Teamwork
 
 ## Leadership & Community
 
 ### Featured: SYNCS — Sydney Computing Society
-- Description: One of the University of Sydney's largest computing student societies. (TODO: adjust if needed)
+- Description: The University of Sydney's largest student tech society.
 - Impact line: Undergraduate Rep → Co-President in 12 months
 - Roles (most recent first):
   - Co-President — Sep 2026 – present (CURRENT)
-  - Competition Events Coordinator — Apr 2026 – Aug 2026 (TODO: resume says Mar 2026 — confirm)
+  - Competition Events Director — Mar 2026 – Aug 2026
   - Undergraduate Representative — Sep 2025 – Apr 2026
 - Bullets:
-  - Co-President: TODO — add 1–2 concrete things (team size, events, sponsors, initiatives).
+  - Lead a society of 5,000+ members as Co-President, organising a team of 60 executives and committee members.
+  - Initiated the first SYNCS Tech Fest, planned for 2027.
   - Ran 4 flagship coding competitions, including the Front-end Development Race (50+ participants), helping lift overall society engagement by 10%.
   - Designed and taught crash courses for INFO1110, COMP2123 and ISYS2120 (20–30 students each) and turned a weekly study help desk into a Leetcoding Club averaging 20 students per session.
   - Liaised between students, School of Computer Science staff and the society, lifting undergraduate event participation by 10%.
@@ -87,7 +88,8 @@
 - Tags: Leadership, Competitive Programming, Partnerships
 
 ### Also involved in (compact)
-- SUAMS — Sydney University Association of Malaysian Students · Secretary · Nov 2025 – Oct 2026 (TODO: add one achievement if notable)
+- SUAMS — Sydney University Association of Malaysian Students · Secretary · Nov 2025 – Oct 2026
+  - Initiated operational changes to improve internal workflow.
 
 ## Awards
 - Dean's List of Excellence in Academic Performance (2025)
@@ -98,7 +100,7 @@
 - 1st at USYD, Top 20 overall — 2025 ICPC South Pacific Preliminary Round
 
 ## Education
-- University of Sydney — Bachelor of Engineering (Honours), Software, 2024 – present. WAM 92.5 (TODO confirm).
+- University of Sydney — Bachelor of Engineering (Honours), Software, 2024 – present. WAM 92.1.
 - Chong Hwa Independent High School, Kuala Lumpur — UEC 6A1 2A2 (equivalent to ATAR 99.95).
 
 ## Skills
@@ -108,8 +110,14 @@
 - Practices: Agile/Scrum, Object-Oriented Design, code review, Git workflows
 - Spoken languages: English, Malay, Mandarin, Cantonese
 
-## About (TODO: rewrite in your own voice — this is a draft)
-I'm a Software Engineering student at the University of Sydney, originally from Kuala Lumpur. I got hooked on programming through competitive programming, and these days I spend as much time helping other students get better at it as I do solving problems myself — through SCPC, SYNCS crash courses and our weekly Leetcoding Club. On the engineering side, I enjoy building systems that are actually used: from a live voting platform to an LLM agent for a manufacturing company. I'm looking for software engineering roles where I can keep building and keep leading. (TODO: say what roles/dates you're open to)
+## About
+I'm a Software Engineering student at the University of Sydney, focused on building high-performance systems where finance meets code. As a SIUAES and Dalyell Scholar, I thrive on interdisciplinary challenges and on engineering scalable solutions to real-world problems.
+
+My recent work has centred on the intersection of fintech and Web3: architecting real-time trading bots, managing complex data synchronisation over WebSockets, and exploring on-chain logic through Solidity smart contracts.
+
+I'm particularly passionate about backend engineering and the potential of decentralised finance (DeFi). Long term, I want to combine my technical skills with my love of sport to create a next-generation sports platform.
+
+I'm always keen to collaborate on impactful projects or talk about the future of Web3. Let's connect!
 
 ## Contact
 - Heading: Let's build something

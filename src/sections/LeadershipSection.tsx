@@ -85,9 +85,12 @@ export function LeadershipSection() {
                 <h4 className="text-body-md md:text-title-md">
                   {short} — {name}
                 </h4>
-                <p className="text-body-sm text-primary">
-                  {role} {note && <RichText>{note}</RichText>}
-                </p>
+                <p className="text-body-sm text-primary">{role}</p>
+                {note && (
+                  <p className="text-body-sm text-on-surface-variant">
+                    <RichText>{note}</RichText>
+                  </p>
+                )}
               </div>
               <p className="shrink-0 font-label text-label-sm text-on-surface-variant tabular-nums md:text-label-md">
                 {dates}

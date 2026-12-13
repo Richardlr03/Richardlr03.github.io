@@ -28,10 +28,8 @@ export interface Project {
   problem: string;
   built: string;
   result: string;
-  liveUrl?: string;
-  codeUrl?: string;
-  /** Shown in place of missing links. */
-  linkNote?: string;
+  /** The first link is shown as the primary button. */
+  links: { label: string; url: string }[];
   /** Real screenshot in /public, e.g. { src: '/votora.webp', alt: '...' }. */
   image?: { src: string; alt: string };
   tags: string[];
@@ -96,7 +94,7 @@ export const cv = {
 };
 
 export const highlights: Highlight[] = [
-  { value: '92.5 WAM', label: 'High Distinction (TODO: confirm 92.5 vs 92.1)' },
+  { value: '92.1 WAM', label: 'High Distinction' },
   { value: '1st at USYD · Top 20 overall', label: 'ICPC South Pacific Preliminary 2025' },
   {
     value: '220 participants',
@@ -161,8 +159,11 @@ export const projects: Project[] = [
       'A full-stack voting platform supporting 5 election systems with configurable rules, deterministic ballot-tallying algorithms in Python/Flask, and a normalised 10-table MySQL schema.',
     result:
       'Independently deployed and maintained live in production; responsive UI tested with 5 users.',
-    liveUrl: 'https://votora.me/',
-    linkNote: 'Code: TODO (GitHub repo link)',
+    links: [
+      { label: 'Live', url: 'https://www.votora.me/' },
+      { label: 'Code', url: 'https://github.com/Richardlr03/Votora' },
+    ],
+    image: { src: '/votora.webp', alt: 'Votora home page' },
     tags: ['Python', 'Flask', 'MySQL', 'Bootstrap', 'JavaScript', 'Render'],
   },
   {
@@ -173,7 +174,8 @@ export const projects: Project[] = [
     built:
       'One of 3 programmers on a fishing-themed game; implemented the UI and core gameplay logic in Godot.',
     result: 'Won "Best Fishing Game".',
-    linkNote: 'Links: TODO (itch.io / GitHub link)',
+    links: [{ label: 'itch.io', url: 'https://richardlr03.itch.io/finvolution' }],
+    image: { src: '/finvolution.webp', alt: 'Finvolution title screen' },
     tags: ['Godot', 'GDScript', 'Game jam', 'Teamwork'],
   },
 ];
@@ -183,18 +185,19 @@ export const societies: Society[] = [
     short: 'SYNCS',
     name: 'Sydney Computing Society',
     description:
-      "One of the University of Sydney's largest computing student societies. (TODO: adjust if needed)",
+      "The University of Sydney's largest student tech society.",
     impact: 'Undergraduate Rep → Co-President in 12 months',
     roles: [
       { title: 'Co-President', dates: 'Sep 2026 – present', current: true },
       {
-        title: 'Competition Events Coordinator',
-        dates: 'Apr 2026 – Aug 2026 (TODO: resume says Mar 2026 — confirm)',
+        title: 'Competition Events Director',
+        dates: 'Mar 2026 – Aug 2026',
       },
       { title: 'Undergraduate Representative', dates: 'Sep 2025 – Apr 2026' },
     ],
     bullets: [
-      'Co-President: TODO — add 1–2 concrete things (team size, events, sponsors, initiatives).',
+      'Lead a society of 5,000+ members as Co-President, organising a team of 60 executives and committee members.',
+      'Initiated the first SYNCS Tech Fest, planned for 2027.',
       'Ran 4 flagship coding competitions, including the Front-end Development Race (50+ participants), helping lift overall society engagement by 10%.',
       'Designed and taught crash courses for INFO1110, COMP2123 and ISYS2120 (20–30 students each) and turned a weekly study help desk into a Leetcoding Club averaging 20 students per session.',
       'Liaised between students, School of Computer Science staff and the society, lifting undergraduate event participation by 10%.',
@@ -225,7 +228,7 @@ export const alsoInvolved: Involvement[] = [
     name: 'Sydney University Association of Malaysian Students',
     role: 'Secretary',
     dates: 'Nov 2025 – Oct 2026',
-    note: '(TODO: add one achievement if notable)',
+    note: 'Initiated operational changes to improve internal workflow.',
   },
 ];
 
@@ -249,7 +252,7 @@ export const education: Education[] = [
     institution: 'University of Sydney',
     qualification: 'Bachelor of Engineering (Honours), Software',
     dates: '2024 – present',
-    note: 'WAM 92.5 (TODO confirm).',
+    note: 'WAM 92.1.',
   },
   {
     institution: 'Chong Hwa Independent High School, Kuala Lumpur',
@@ -282,8 +285,12 @@ export const spokenLanguages = {
 };
 
 export const about = {
-  note: '(TODO: rewrite in your own voice — this is a draft)',
-  text: "I'm a Software Engineering student at the University of Sydney, originally from Kuala Lumpur. I got hooked on programming through competitive programming, and these days I spend as much time helping other students get better at it as I do solving problems myself — through SCPC, SYNCS crash courses and our weekly Leetcoding Club. On the engineering side, I enjoy building systems that are actually used: from a live voting platform to an LLM agent for a manufacturing company. I'm looking for software engineering roles where I can keep building and keep leading. (TODO: say what roles/dates you're open to)",
+  paragraphs: [
+    "I'm a Software Engineering student at the University of Sydney, focused on building high-performance systems where finance meets code. As a SIUAES and Dalyell Scholar, I thrive on interdisciplinary challenges and on engineering scalable solutions to real-world problems.",
+    "My recent work has centred on the intersection of fintech and Web3: architecting real-time trading bots, managing complex data synchronisation over WebSockets, and exploring on-chain logic through Solidity smart contracts.",
+    "I'm particularly passionate about backend engineering and the potential of decentralised finance (DeFi). Long term, I want to combine my technical skills with my love of sport to create a next-generation sports platform.",
+    "I'm always keen to collaborate on impactful projects or talk about the future of Web3. Let's connect!",
+  ],
   /** Real portrait in /public, e.g. { src: '/portrait.webp', alt: 'Portrait of Richard Tam' }. */
   photo: undefined as { src: string; alt: string } | undefined,
 };

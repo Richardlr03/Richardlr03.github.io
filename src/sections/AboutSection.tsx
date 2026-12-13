@@ -27,12 +27,11 @@ export function AboutSection() {
           )}
         </div>
         <div className="flex flex-col gap-gutter-sm md:col-span-2">
-          <p className="text-body-sm">
-            <RichText>{about.note}</RichText>
-          </p>
-          <p className="text-body-md text-pretty">
-            <RichText>{about.text}</RichText>
-          </p>
+          {about.paragraphs.map((paragraph) => (
+            <p key={paragraph} className="text-body-md text-pretty">
+              <RichText>{paragraph}</RichText>
+            </p>
+          ))}
         </div>
       </div>
     </Section>
