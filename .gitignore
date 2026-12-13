@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.*
+*.local
+.DS_Store
+# Stitch reference exports (local only)
+design
+# Local editor / agent settings
+.claude
