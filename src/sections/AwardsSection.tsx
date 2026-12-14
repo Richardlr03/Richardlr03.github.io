@@ -1,24 +1,29 @@
 import { Section } from '../components/Section';
-import { awards } from '../data/content';
+import { awardYears } from '../data/content';
 
 export function AwardsSection() {
   return (
     <Section id="awards" heading="Awards">
-      <ul className="grid gap-gutter-sm md:grid-cols-2 md:gap-gutter-md lg:grid-cols-3">
-        {awards.map(({ title, detail }) => (
-          <li
-            key={title}
-            className="card flex items-center justify-between gap-gutter-md p-gutter-md md:flex-col md:items-start md:gap-gutter-xs"
-          >
-            <p className="text-body-md text-pretty md:text-title-md">{title}</p>
-            {detail && (
-              <p className="text-right font-label text-label-sm text-primary tabular-nums md:text-left">
-                {detail}
-              </p>
-            )}
+      <ol className="flex flex-col gap-gutter-lg border-l border-outline-variant pl-gutter-lg md:gap-gutter-xl md:pl-gutter-xl">
+        {awardYears.map(({ year, awards }, i) => (
+          <li key={year} className="relative flex flex-col gap-gutter-sm md:gap-gutter-md">
+            <span
+              aria-hidden="true"
+              className={`absolute top-2 -left-gutter-lg size-3 -translate-x-1/2 rounded-full ring-4 ring-surface md:top-2.5 md:-left-gutter-xl ${i === 0 ? 'bg-primary' : 'bg-outline-variant'}`}
+            />
+            <h3 className="font-headline text-title-lg text-primary tabular-nums md:text-headline-md">
+              {year}
+            </h3>
+            <ul className="grid gap-gutter-sm md:grid-cols-2 md:gap-gutter-md">
+              {awards.map((award) => (
+                <li key={award} className="card p-gutter-md text-body-md text-pretty md:text-title-md">
+                  {award}
+                </li>
+              ))}
+            </ul>
           </li>
         ))}
-      </ul>
+      </ol>
     </Section>
   );
 }

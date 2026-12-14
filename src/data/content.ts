@@ -59,9 +59,9 @@ export interface Involvement {
   note?: string;
 }
 
-export interface Award {
-  title: string;
-  detail?: string;
+export interface AwardYear {
+  year: string;
+  awards: string[];
 }
 
 export interface Education {
@@ -228,18 +228,21 @@ export const alsoInvolved: Involvement[] = [
   },
 ];
 
-export const awards: Award[] = [
-  { title: "Dean's List of Excellence in Academic Performance", detail: '2025' },
-  { title: 'University of Sydney Academic Merit Prize', detail: '2025' },
-  { title: 'Dalyell Scholar' },
+/** Most recent first. */
+export const awardYears: AwardYear[] = [
   {
-    title: 'Sydney International Undergraduate Academic Excellence Scholar',
-    detail: 'SIUAES',
+    year: '2025',
+    awards: [
+      "Dean's List of Excellence in Academic Performance",
+      'University of Sydney Academic Merit Prize',
+    ],
   },
-  { title: 'Perfect 100 in INFO1113, SOFT2201 and MATH1061' },
   {
-    title: '1st at USYD, Top 20 overall',
-    detail: '2025 ICPC South Pacific Preliminary Round',
+    year: '2024',
+    awards: [
+      'Sydney International Undergraduate Academic Excellence Scholar (SIUAES)',
+      'Dalyell Scholar',
+    ],
   },
 ];
 

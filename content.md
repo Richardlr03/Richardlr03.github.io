@@ -92,12 +92,12 @@
   - Initiated operational changes to improve internal workflow.
 
 ## Awards
-- Dean's List of Excellence in Academic Performance (2025)
-- University of Sydney Academic Merit Prize (2025)
-- Dalyell Scholar
+### 2025
+- Dean's List of Excellence in Academic Performance
+- University of Sydney Academic Merit Prize
+### 2024
 - Sydney International Undergraduate Academic Excellence Scholar (SIUAES)
-- Perfect 100 in INFO1113, SOFT2201 and MATH1061
-- 1st at USYD, Top 20 overall — 2025 ICPC South Pacific Preliminary Round
+- Dalyell Scholar
 
 ## Education
 - University of Sydney — Bachelor of Engineering (Honours), Software, 2024 – present. WAM 92.1.
