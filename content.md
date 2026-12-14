@@ -101,7 +101,7 @@
 
 ## Education
 - University of Sydney — Bachelor of Engineering (Honours), Software, 2024 – present. WAM 92.1.
-- Chong Hwa Independent High School, Kuala Lumpur — UEC 6A1 2A2 (equivalent to ATAR 99.95).
+- Chong Hwa Independent High School, Kuala Lumpur — 2018 – 2023. UEC 6A1 2A2 (equivalent to ATAR 99.95).
 
 ## Skills
 - Languages: Python, Java, C, C++, TypeScript, JavaScript, SQL, HTML/CSS, Solidity

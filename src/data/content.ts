@@ -67,7 +67,7 @@ export interface AwardYear {
 export interface Education {
   institution: string;
   qualification: string;
-  dates?: string;
+  dates: string;
   note?: string;
 }
 
@@ -246,6 +246,7 @@ export const awardYears: AwardYear[] = [
   },
 ];
 
+/** Most recent first. */
 export const education: Education[] = [
   {
     institution: 'University of Sydney',
@@ -256,6 +257,7 @@ export const education: Education[] = [
   {
     institution: 'Chong Hwa Independent High School, Kuala Lumpur',
     qualification: 'UEC 6A1 2A2 (equivalent to ATAR 99.95).',
+    dates: '2018 – 2023',
   },
 ];
 
