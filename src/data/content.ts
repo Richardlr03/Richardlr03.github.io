@@ -294,11 +294,3 @@ export const about = {
   ],
   photo: { src: '/portrait.webp', alt: 'Portrait of Richard Tam' },
 };
-
-export const contact = {
-  heading: "Let's build something",
-  /** Form service URL that accepts a standard POST (e.g. Formspree). The form stays disabled until set. */
-  formEndpoint: undefined as string | undefined,
-  formNote:
-    'Contact form: TODO — choose a static form service (e.g. Formspree) or link to LinkedIn only',
-};

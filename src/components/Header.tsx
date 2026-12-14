@@ -9,11 +9,10 @@ const links = [
   'education',
   'skills',
   'about',
-  'contact',
 ];
 
-const linkClass = (id: string) =>
-  `font-label text-label-md transition-colors ${id === 'contact' ? 'text-primary hover:text-secondary' : 'text-on-surface-variant hover:text-primary'}`;
+const linkClass =
+  'font-label text-label-md text-on-surface-variant transition-colors hover:text-primary';
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -40,7 +39,7 @@ export function Header() {
 
         <nav aria-label="Primary" className="hidden items-center gap-gutter-lg lg:flex">
           {links.map((id) => (
-            <a key={id} href={`#${id}`} className={linkClass(id)}>
+            <a key={id} href={`#${id}`} className={linkClass}>
               {id}
             </a>
           ))}
@@ -69,7 +68,7 @@ export function Header() {
             key={id}
             href={`#${id}`}
             onClick={() => setOpen(false)}
-            className={`block py-3 ${linkClass(id)}`}
+            className={`block py-3 ${linkClass}`}
           >
             {id}
           </a>

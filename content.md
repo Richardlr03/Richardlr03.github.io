@@ -119,7 +119,7 @@ I'm particularly passionate about backend engineering and the potential of decen
 
 I'm always keen to collaborate on impactful projects or talk about the future of Web3. Let's connect!
 
-## Contact
+## Contact (hidden on the site for now)
 - Heading: Let's build something
 - Show: LinkedIn button, GitHub button, contact form (name, message)
 - Contact form: TODO — choose a static form service (e.g. Formspree) or link to LinkedIn only

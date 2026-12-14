@@ -2,7 +2,6 @@ import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { AboutSection } from './sections/AboutSection';
 import { AwardsSection } from './sections/AwardsSection';
-import { ContactSection } from './sections/ContactSection';
 import { EducationSection } from './sections/EducationSection';
 import { ExperienceSection } from './sections/ExperienceSection';
 import { Hero } from './sections/Hero';
@@ -35,7 +34,6 @@ export function App() {
         <EducationSection />
         <SkillsSection />
         <AboutSection />
-        <ContactSection />
       </main>
       <Footer />
     </div>

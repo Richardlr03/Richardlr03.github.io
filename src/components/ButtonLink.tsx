@@ -17,7 +17,7 @@ interface ButtonStyle {
   size?: keyof typeof sizes;
 }
 
-export const buttonClass = ({ variant = 'primary', size = 'md' }: ButtonStyle = {}) =>
+const buttonClass = ({ variant = 'primary', size = 'md' }: ButtonStyle = {}) =>
   `inline-flex items-center justify-center rounded-control text-label-lg transition-colors ${variants[variant]} ${sizes[size]}`;
 
 interface Props extends ButtonStyle {
