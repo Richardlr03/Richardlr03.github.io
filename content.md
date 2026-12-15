@@ -68,10 +68,11 @@
     - Lead a society of 5,000+ members as Co-President, organising a team of 60 executives and committee members.
     - Initiated the first SYNCS Tech Fest, planned for 2027.
   - Competition Events Coordinator — Mar 2026 – Aug 2026
-    - Ran 4 flagship coding competitions, including the Front-end Development Race (50+ participants), helping lift overall society engagement by 10%.
-  - Undergraduate Representative — Sep 2025 – Apr 2026
-    - Designed and taught crash courses for INFO1110, COMP2123 and ISYS2120 (20–30 students each) and turned a weekly study help desk into a Leetcoding Club averaging 20 students per session.
-    - Liaised between students, School of Computer Science staff and the society, lifting undergraduate event participation by 10%.
+    - Co-organised the first joint SYNCS × SCPC Programming Competition, drawing 220 participants.
+    - Co-organised a Front-end Development Race with GDG USYD for 50 participants.
+  - Undergraduate Representative — Sep 2025 – Mar 2026
+    - Designed and taught crash courses in Introduction to Programming, Data Structures and Algorithms, and Database Management, each attended by 20–30 students.
+    - Relaunched the weekly study help desk as a Leetcoding Club, drawing around 20 students per session.
 - Tags: Leadership, Events, Teaching
 
 ### Featured: SCPC — Sydney Competitive Programming Club
