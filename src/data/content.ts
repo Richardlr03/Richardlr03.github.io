@@ -97,11 +97,6 @@ export const cvUrl = '/cv.pdf';
 export const highlights: Highlight[] = [
   { value: '92.1 WAM', label: 'High Distinction' },
   { value: '1st at USYD · Top 20 overall', label: 'ICPC South Pacific Preliminary 2025' },
-  {
-    value: '220 participants',
-    label: 'co-organised the first SYNCS × SCPC Programming Competition',
-  },
-  { value: '2', label: 'software engineering internships' },
 ];
 
 export const experience: Experience[] = [
@@ -216,14 +211,14 @@ export const societies: Society[] = [
         ],
       },
     ],
-    tags: ['Leadership', 'Events', 'Teaching'],
+    tags: ['Leadership', 'Coding Competitions', 'Teaching'],
   },
   {
     short: 'SCPC',
     logo: '/logos/scpc.webp',
     name: 'Sydney Competitive Programming Club',
     description: "The University of Sydney's competitive programming club.",
-    impact: '220 participants · first SYNCS × SCPC Programming Competition',
+    impact: 'First SYNCS × SCPC Programming Competition',
     roles: [
       {
         title: 'President',

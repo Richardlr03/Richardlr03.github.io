@@ -17,8 +17,6 @@
 ## Highlights (stat cards)
 - 92.1 WAM — High Distinction
 - 1st at USYD · Top 20 overall — ICPC South Pacific Preliminary 2025
-- 220 participants — co-organised the first SYNCS × SCPC Programming Competition
-- 2 software engineering internships
 
 ## Experience
 
