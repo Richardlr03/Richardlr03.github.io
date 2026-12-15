@@ -11,7 +11,7 @@ export function TagList({ items, label, strong = false }: Props) {
       {items.map((item) => (
         <li
           key={item}
-          className={`rounded-sm border border-outline-variant bg-surface-container px-gutter-sm py-gutter-xs font-label text-label-sm ${strong ? 'text-on-surface' : 'text-on-surface-variant'}`}
+          className={`rounded-sm border border-outline-variant bg-surface-container px-gutter-sm py-gutter-xs font-label text-label-sm transition-colors hover:border-primary/60 hover:text-primary ${strong ? 'text-on-surface' : 'text-on-surface-variant'}`}
         >
           {item}
         </li>

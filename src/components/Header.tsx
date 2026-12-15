@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useActiveSection } from '../usePageEffects';
 import { Icon } from './Icon';
 
 const links = [
@@ -16,6 +17,7 @@ const linkClass =
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const active = useActiveSection(links);
 
   useEffect(() => {
     if (!open) return;
@@ -25,7 +27,7 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-outline-variant bg-surface">
+    <header className="sticky top-0 z-50 border-b border-outline-variant/70 bg-surface/75 backdrop-blur-md">
       <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-gutter-sm px-gutter-md md:h-16 md:px-gutter-xl">
         <a
           href="#top"
@@ -39,7 +41,12 @@ export function Header() {
 
         <nav aria-label="Primary" className="hidden items-center gap-gutter-lg lg:flex">
           {links.map((id) => (
-            <a key={id} href={`#${id}`} className={linkClass}>
+            <a
+              key={id}
+              href={`#${id}`}
+              aria-current={active === id ? 'location' : undefined}
+              className={`relative py-gutter-xs ${linkClass} after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:bg-primary after:transition-transform ${active === id ? 'text-primary after:scale-x-100' : 'after:scale-x-0 hover:after:scale-x-100'}`}
+            >
               {id}
             </a>
           ))}

@@ -1,11 +1,12 @@
 import { ButtonLink } from '../components/ButtonLink';
+import { Disclosure } from '../components/Disclosure';
 import { Section } from '../components/Section';
 import { TagList } from '../components/TagList';
 import { projects, type Project } from '../data/content';
 
 function Preview({ project }: { project: Project }) {
   return (
-    <div className="flex aspect-video items-center justify-center overflow-hidden border-b border-outline-variant bg-surface-container">
+    <div className="relative flex aspect-video items-center justify-center overflow-hidden border-b border-outline-variant bg-surface-container">
       {project.image ? (
         <img
           src={project.image.src}
@@ -14,7 +15,7 @@ function Preview({ project }: { project: Project }) {
           height={540}
           loading="lazy"
           decoding="async"
-          className="size-full object-cover"
+          className="size-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
         />
       ) : (
         <span aria-hidden="true" className="font-label text-headline-md text-outline">
@@ -29,11 +30,10 @@ function ProjectCard({ project }: { project: Project }) {
   const details = [
     ['Problem', project.problem],
     ['What I built', project.built],
-    ['Result', project.result],
   ];
 
   return (
-    <article className="card flex flex-col overflow-hidden transition-colors hover:border-outline">
+    <article className="card card-interactive group flex flex-col overflow-hidden">
       <Preview project={project} />
       <div className="flex grow flex-col gap-gutter-md p-gutter-md md:p-gutter-lg">
         <header className="flex flex-col gap-gutter-xs">
@@ -45,16 +45,22 @@ function ProjectCard({ project }: { project: Project }) {
           </div>
           <p className="text-body-sm text-on-surface-variant">{project.subtitle}</p>
         </header>
-        <dl className="flex flex-col gap-gutter-sm">
-          {details.map(([term, text]) => (
-            <div key={term}>
-              <dt className="font-label text-label-sm text-primary">{term}</dt>
-              <dd className="text-body-sm text-pretty text-on-surface-variant md:text-body-md">
-                {text}
-              </dd>
-            </div>
-          ))}
-        </dl>
+        <div className="rounded-control border-l-2 border-primary bg-primary/5 px-gutter-md py-gutter-sm">
+          <p className="font-label text-label-sm text-primary">Result</p>
+          <p className="text-body-sm text-pretty md:text-body-md">{project.result}</p>
+        </div>
+        <Disclosure showLabel="How I built it" hideLabel="Show less">
+          <dl className="flex flex-col gap-gutter-sm">
+            {details.map(([term, text]) => (
+              <div key={term}>
+                <dt className="font-label text-label-sm text-primary">{term}</dt>
+                <dd className="text-body-sm text-pretty text-on-surface-variant md:text-body-md">
+                  {text}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </Disclosure>
         <TagList items={project.tags} label="Technologies and skills" />
         <footer className="mt-auto flex flex-wrap items-center gap-gutter-sm pt-gutter-sm">
           {project.links.map(({ label, url }, i) => (

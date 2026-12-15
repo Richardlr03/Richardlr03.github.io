@@ -10,7 +10,7 @@ export function EducationSection() {
         entries={education.map(({ institution, qualification, dates, note }) => ({
           label: dates,
           content: (
-            <article className="card flex flex-col gap-gutter-xs p-gutter-md md:p-gutter-lg">
+            <article className="card card-interactive flex flex-col gap-gutter-xs p-gutter-md md:p-gutter-lg">
               <h4 className="font-headline text-title-lg">{institution}</h4>
               <p className="text-body-md text-on-surface-variant">{qualification}</p>
               {note && (

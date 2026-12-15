@@ -11,7 +11,7 @@ export function AwardsSection() {
           content: (
             <ul className="grid gap-gutter-sm md:grid-cols-2 md:gap-gutter-md">
               {awards.map((award) => (
-                <li key={award} className="card p-gutter-md text-body-md text-pretty md:text-title-md">
+                <li key={award} className="card card-interactive p-gutter-md text-body-md text-pretty md:text-title-md">
                   {award}
                 </li>
               ))}

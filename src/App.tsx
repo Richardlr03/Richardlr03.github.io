@@ -9,10 +9,14 @@ import { Highlights } from './sections/Highlights';
 import { LeadershipSection } from './sections/LeadershipSection';
 import { ProjectsSection } from './sections/ProjectsSection';
 import { SkillsSection } from './sections/SkillsSection';
+import { usePageEffects } from './usePageEffects';
 
 export function App() {
+  usePageEffects();
+
   return (
-    <div id="top">
+    <div id="top" className="relative isolate">
+      <div aria-hidden="true" className="backdrop" />
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-60 focus:rounded-control focus:bg-primary focus:px-gutter-md focus:py-2 focus:text-on-primary"

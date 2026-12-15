@@ -1,5 +1,6 @@
 import { useId, useRef, useState, type KeyboardEvent } from 'react';
 import { BulletList } from '../components/BulletList';
+import { Disclosure } from '../components/Disclosure';
 import { Logo } from '../components/Logo';
 import { RichText } from '../components/RichText';
 import { Section } from '../components/Section';
@@ -47,6 +48,11 @@ const rowClass =
 function SocietyCard({ society }: { society: Society }) {
   const { roles } = society;
   const [selected, setSelected] = useState(() => Math.max(0, roles.findIndex(hasDetails)));
+  const [open, setOpen] = useState(false);
+  const pick = (i: number) => {
+    setSelected(i);
+    setOpen(true);
+  };
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const id = useId();
   const selectable = roles.map((role, i) => (hasDetails(role) ? i : -1)).filter((i) => i >= 0);
@@ -66,12 +72,12 @@ function SocietyCard({ society }: { society: Society }) {
     if (next === undefined) return;
     e.preventDefault();
     const target = selectable[(next + selectable.length) % selectable.length];
-    setSelected(target);
+    pick(target);
     tabs.current[target]?.focus();
   };
 
   return (
-    <article className="card flex flex-col gap-gutter-md p-gutter-md md:p-gutter-lg">
+    <article className="card card-interactive flex flex-col gap-gutter-md p-gutter-md md:p-gutter-lg">
       <header className="flex items-start gap-gutter-sm md:gap-gutter-md">
         <Logo src={society.logo} />
         <div className="flex flex-col gap-gutter-xs">
@@ -111,7 +117,7 @@ function SocietyCard({ society }: { society: Society }) {
                 aria-selected={i === selected}
                 aria-controls={`${id}-panel`}
                 tabIndex={i === selected ? 0 : -1}
-                onClick={() => setSelected(i)}
+                onClick={() => pick(i)}
                 className={`w-full cursor-pointer rounded-sm px-gutter-sm py-gutter-xs text-left transition-colors hover:bg-surface-container ${i === selected ? 'bg-surface-container' : ''}`}
               >
                 <span className={rowClass}>
@@ -136,17 +142,24 @@ function SocietyCard({ society }: { society: Society }) {
       </p>
 
       {active?.bullets && (
-        <div
-          role="tabpanel"
-          id={`${id}-panel`}
-          aria-labelledby={`${id}-tab-${selected}`}
-          className="flex flex-col gap-gutter-xs"
+        <Disclosure
+          open={open}
+          onOpenChange={setOpen}
+          showLabel="What I did"
+          hideLabel="Show less"
         >
-          <p className="font-label text-label-sm text-on-surface-variant">
-            {`// ${active.title.toLowerCase()}`}
-          </p>
-          <BulletList items={active.bullets} compact />
-        </div>
+          <div
+            role="tabpanel"
+            id={`${id}-panel`}
+            aria-labelledby={`${id}-tab-${selected}`}
+            className="flex flex-col gap-gutter-xs"
+          >
+            <p className="font-label text-label-sm text-on-surface-variant">
+              {`// ${active.title.toLowerCase()}`}
+            </p>
+            <BulletList items={active.bullets} compact />
+          </div>
+        </Disclosure>
       )}
 
       <footer className="mt-auto pt-gutter-xs">
@@ -170,7 +183,7 @@ export function LeadershipSection() {
           Also involved in
         </h3>
         {alsoInvolved.map(({ short, logo, name, role, dates, note }) => (
-          <article key={short} className="card flex items-start gap-gutter-md p-gutter-md md:items-center">
+          <article key={short} className="card card-interactive flex items-start gap-gutter-md p-gutter-md md:items-center">
             <Logo src={logo} />
             <div className="flex grow flex-col gap-gutter-xs md:flex-row md:items-center md:justify-between md:gap-gutter-md">
               <div className="flex flex-col gap-gutter-xs">

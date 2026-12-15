@@ -1,7 +1,8 @@
 import { Icon, type IconName } from './Icon';
 
 const variants = {
-  primary: 'bg-primary text-on-primary hover:bg-secondary',
+  primary:
+    'bg-primary text-on-primary shadow-[0_0_24px_-6px] shadow-primary/60 hover:bg-secondary hover:shadow-primary/80',
   secondary:
     'border border-outline-variant bg-surface-container-low text-on-surface hover:border-primary hover:bg-surface-container',
 };
@@ -18,7 +19,7 @@ interface ButtonStyle {
 }
 
 const buttonClass = ({ variant = 'primary', size = 'md' }: ButtonStyle = {}) =>
-  `inline-flex items-center justify-center rounded-control text-label-lg transition-colors ${variants[variant]} ${sizes[size]}`;
+  `inline-flex items-center justify-center rounded-control text-label-lg transition-[color,background-color,border-color,box-shadow,translate] hover:-translate-y-0.5 ${variants[variant]} ${sizes[size]}`;
 
 interface Props extends ButtonStyle {
   href: string;
