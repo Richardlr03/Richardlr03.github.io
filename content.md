@@ -79,10 +79,13 @@
 - Impact line: 220 participants · first SYNCS × SCPC Programming Competition
 - Roles (most recent first), each with what I did in that role:
   - President — Mar 2026 – present (CURRENT)
-    - Lead weekly Codeforces sessions with solution walkthroughs and the algorithmic reasoning behind each problem for ~20 regular attendees.
-    - Run crash courses on advanced algorithms for upper-level CS units.
     - Co-organised the first joint SYNCS × SCPC Programming Competition with 220 participants.
+    - Led a comprehensive organisational rebuild, establishing the society's administrative foundations.
+    - Secured formal university affiliation by working with the School of Computer Science and Faculty of Engineering to establish long-term institutional support.
+    - Grew membership from 0 to 200 members.
   - Events Committee — Apr 2025 – Mar 2026
+    - Lead weekly Codeforces sessions with solution walkthroughs and the algorithmic reasoning behind each problem for ~20 regular attendees.
+    - Ran crash courses on upper-level advanced CS units.
 - Tags: Leadership, Competitive Programming, Partnerships
 
 ### Also involved in (compact)
