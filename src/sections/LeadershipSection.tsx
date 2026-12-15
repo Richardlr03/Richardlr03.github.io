@@ -1,5 +1,5 @@
 import { BulletList } from '../components/BulletList';
-import { Monogram } from '../components/Monogram';
+import { Logo } from '../components/Logo';
 import { RichText } from '../components/RichText';
 import { Section } from '../components/Section';
 import { TagList } from '../components/TagList';
@@ -42,7 +42,7 @@ function SocietyCard({ society }: { society: Society }) {
   return (
     <article className="card flex flex-col gap-gutter-md p-gutter-md md:p-gutter-lg">
       <header className="flex items-start gap-gutter-sm md:gap-gutter-md">
-        <Monogram text={society.short} />
+        <Logo src={society.logo} />
         <div className="flex flex-col gap-gutter-xs">
           <h3 className="font-headline text-title-lg text-balance">
             {society.short} — {society.name}
@@ -77,9 +77,9 @@ export function LeadershipSection() {
         <h3 className="font-label text-label-sm text-on-surface-variant md:text-label-md">
           Also involved in
         </h3>
-        {alsoInvolved.map(({ short, name, role, dates, note }) => (
+        {alsoInvolved.map(({ short, logo, name, role, dates, note }) => (
           <article key={short} className="card flex items-start gap-gutter-md p-gutter-md md:items-center">
-            <Monogram text={short} muted />
+            <Logo src={logo} />
             <div className="flex grow flex-col gap-gutter-xs md:flex-row md:items-center md:justify-between md:gap-gutter-md">
               <div className="flex flex-col gap-gutter-xs">
                 <h4 className="text-body-md md:text-title-md">

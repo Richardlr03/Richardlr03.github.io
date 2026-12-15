@@ -43,6 +43,8 @@ export interface SocietyRole {
 
 export interface Society {
   short: string;
+  /** Square logo in /public/logos. */
+  logo: string;
   name: string;
   description: string;
   impact: string;
@@ -53,6 +55,8 @@ export interface Society {
 
 export interface Involvement {
   short: string;
+  /** Square logo in /public/logos. */
+  logo: string;
   name: string;
   role: string;
   dates: string;
@@ -179,6 +183,7 @@ export const projects: Project[] = [
 export const societies: Society[] = [
   {
     short: 'SYNCS',
+    logo: '/logos/syncs.webp',
     name: 'Sydney Computing Society',
     description:
       "The University of Sydney's largest student tech society.",
@@ -202,6 +207,7 @@ export const societies: Society[] = [
   },
   {
     short: 'SCPC',
+    logo: '/logos/scpc.webp',
     name: 'Sydney Competitive Programming Club',
     description: "The University of Sydney's competitive programming club.",
     impact: '220 participants · first SYNCS × SCPC Programming Competition',
@@ -221,6 +227,7 @@ export const societies: Society[] = [
 export const alsoInvolved: Involvement[] = [
   {
     short: 'SUAMS',
+    logo: '/logos/suams.webp',
     name: 'Sydney University Association of Malaysian Students',
     role: 'Secretary',
     dates: 'Nov 2025 – Oct 2026',
