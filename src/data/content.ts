@@ -39,6 +39,8 @@ export interface SocietyRole {
   title: string;
   dates: string;
   current?: boolean;
+  /** What I did in this role. A role with none is shown but can't be selected. */
+  bullets?: string[];
 }
 
 export interface Society {
@@ -49,7 +51,6 @@ export interface Society {
   description: string;
   impact: string;
   roles: SocietyRole[];
-  bullets: string[];
   tags: string[];
 }
 
@@ -189,19 +190,30 @@ export const societies: Society[] = [
       "The University of Sydney's largest student tech society.",
     impact: 'Undergraduate Rep → Co-President in 12 months',
     roles: [
-      { title: 'Co-President', dates: 'Sep 2026 – present', current: true },
+      {
+        title: 'Co-President',
+        dates: 'Sep 2026 – present',
+        current: true,
+        bullets: [
+          'Lead a society of 5,000+ members as Co-President, organising a team of 60 executives and committee members.',
+          'Initiated the first SYNCS Tech Fest, planned for 2027.',
+        ],
+      },
       {
         title: 'Competition Events Coordinator',
         dates: 'Mar 2026 – Aug 2026',
+        bullets: [
+          'Ran 4 flagship coding competitions, including the Front-end Development Race (50+ participants), helping lift overall society engagement by 10%.',
+        ],
       },
-      { title: 'Undergraduate Representative', dates: 'Sep 2025 – Apr 2026' },
-    ],
-    bullets: [
-      'Lead a society of 5,000+ members as Co-President, organising a team of 60 executives and committee members.',
-      'Initiated the first SYNCS Tech Fest, planned for 2027.',
-      'Ran 4 flagship coding competitions, including the Front-end Development Race (50+ participants), helping lift overall society engagement by 10%.',
-      'Designed and taught crash courses for INFO1110, COMP2123 and ISYS2120 (20–30 students each) and turned a weekly study help desk into a Leetcoding Club averaging 20 students per session.',
-      'Liaised between students, School of Computer Science staff and the society, lifting undergraduate event participation by 10%.',
+      {
+        title: 'Undergraduate Representative',
+        dates: 'Sep 2025 – Apr 2026',
+        bullets: [
+          'Designed and taught crash courses for INFO1110, COMP2123 and ISYS2120 (20–30 students each) and turned a weekly study help desk into a Leetcoding Club averaging 20 students per session.',
+          'Liaised between students, School of Computer Science staff and the society, lifting undergraduate event participation by 10%.',
+        ],
+      },
     ],
     tags: ['Leadership', 'Events', 'Teaching'],
   },
@@ -212,13 +224,17 @@ export const societies: Society[] = [
     description: "The University of Sydney's competitive programming club.",
     impact: '220 participants · first SYNCS × SCPC Programming Competition',
     roles: [
-      { title: 'President', dates: 'Mar 2026 – present', current: true },
+      {
+        title: 'President',
+        dates: 'Mar 2026 – present',
+        current: true,
+        bullets: [
+          'Lead weekly Codeforces sessions with solution walkthroughs and the algorithmic reasoning behind each problem for ~20 regular attendees.',
+          'Run crash courses on advanced algorithms for upper-level CS units.',
+          'Co-organised the first joint SYNCS × SCPC Programming Competition with 220 participants.',
+        ],
+      },
       { title: 'Events Committee', dates: 'Apr 2025 – Mar 2026' },
-    ],
-    bullets: [
-      'Lead weekly Codeforces sessions with solution walkthroughs and the algorithmic reasoning behind each problem for ~20 regular attendees.',
-      'Run crash courses on advanced algorithms for upper-level CS units.',
-      'Co-organised the first joint SYNCS × SCPC Programming Competition with 220 participants.',
     ],
     tags: ['Leadership', 'Competitive Programming', 'Partnerships'],
   },

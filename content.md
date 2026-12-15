@@ -63,28 +63,26 @@
 ### Featured: SYNCS — Sydney Computing Society
 - Description: The University of Sydney's largest student tech society.
 - Impact line: Undergraduate Rep → Co-President in 12 months
-- Roles (most recent first):
+- Roles (most recent first), each with what I did in that role:
   - Co-President — Sep 2026 – present (CURRENT)
+    - Lead a society of 5,000+ members as Co-President, organising a team of 60 executives and committee members.
+    - Initiated the first SYNCS Tech Fest, planned for 2027.
   - Competition Events Coordinator — Mar 2026 – Aug 2026
+    - Ran 4 flagship coding competitions, including the Front-end Development Race (50+ participants), helping lift overall society engagement by 10%.
   - Undergraduate Representative — Sep 2025 – Apr 2026
-- Bullets:
-  - Lead a society of 5,000+ members as Co-President, organising a team of 60 executives and committee members.
-  - Initiated the first SYNCS Tech Fest, planned for 2027.
-  - Ran 4 flagship coding competitions, including the Front-end Development Race (50+ participants), helping lift overall society engagement by 10%.
-  - Designed and taught crash courses for INFO1110, COMP2123 and ISYS2120 (20–30 students each) and turned a weekly study help desk into a Leetcoding Club averaging 20 students per session.
-  - Liaised between students, School of Computer Science staff and the society, lifting undergraduate event participation by 10%.
+    - Designed and taught crash courses for INFO1110, COMP2123 and ISYS2120 (20–30 students each) and turned a weekly study help desk into a Leetcoding Club averaging 20 students per session.
+    - Liaised between students, School of Computer Science staff and the society, lifting undergraduate event participation by 10%.
 - Tags: Leadership, Events, Teaching
 
 ### Featured: SCPC — Sydney Competitive Programming Club
 - Description: The University of Sydney's competitive programming club.
 - Impact line: 220 participants · first SYNCS × SCPC Programming Competition
-- Roles (most recent first):
+- Roles (most recent first), each with what I did in that role:
   - President — Mar 2026 – present (CURRENT)
+    - Lead weekly Codeforces sessions with solution walkthroughs and the algorithmic reasoning behind each problem for ~20 regular attendees.
+    - Run crash courses on advanced algorithms for upper-level CS units.
+    - Co-organised the first joint SYNCS × SCPC Programming Competition with 220 participants.
   - Events Committee — Apr 2025 – Mar 2026
-- Bullets:
-  - Lead weekly Codeforces sessions with solution walkthroughs and the algorithmic reasoning behind each problem for ~20 regular attendees.
-  - Run crash courses on advanced algorithms for upper-level CS units.
-  - Co-organised the first joint SYNCS × SCPC Programming Competition with 220 participants.
 - Tags: Leadership, Competitive Programming, Partnerships
 
 ### Also involved in (compact)
