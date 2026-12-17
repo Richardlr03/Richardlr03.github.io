@@ -1,5 +1,6 @@
 import { ButtonLink, IconLink } from '../components/ButtonLink';
 import { Icon } from '../components/Icon';
+import { TypedRoles } from '../components/TypedRoles';
 import { about, cvUrl, identity } from '../data/content';
 
 export function Hero() {
@@ -23,8 +24,8 @@ export function Hero() {
           >
             {identity.name}
           </h1>
-          <p className="rise text-title-md text-on-surface [animation-delay:160ms] md:font-headline md:text-title-lg">
-            {identity.tagline}
+          <p className="rise min-h-6 text-title-md text-on-surface [animation-delay:160ms] md:min-h-7 md:font-headline md:text-title-lg">
+            <TypedRoles roles={identity.tagline.split(' · ')} full={identity.tagline} />
           </p>
           <p className="rise max-w-prose text-body-md text-pretty text-on-surface-variant [animation-delay:240ms] md:text-body-lg">
             {identity.intro}
