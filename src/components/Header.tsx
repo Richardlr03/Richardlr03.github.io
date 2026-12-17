@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useActiveSection } from '../usePageEffects';
 import { Icon } from './Icon';
+import { ScrollProgress } from './ScrollProgress';
 
 const links = [
   'experience',
@@ -28,6 +29,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-outline-variant/70 bg-surface/75 backdrop-blur-md">
+      <ScrollProgress />
       <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-gutter-sm px-gutter-md md:h-16 md:px-gutter-xl">
         <a
           href="#top"
