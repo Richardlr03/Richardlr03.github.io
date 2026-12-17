@@ -4,7 +4,7 @@ import { highlights } from '../data/content';
 export function Highlights() {
   return (
     <section aria-label="Highlights" data-reveal>
-      <ul className="grid gap-gutter-sm md:grid-cols-[repeat(auto-fit,minmax(13rem,1fr))] md:gap-gutter-md">
+      <ul className="focus-group grid gap-gutter-sm md:grid-cols-[repeat(auto-fit,minmax(13rem,1fr))] md:gap-gutter-md">
         {highlights.map(({ value, label }) => (
           <li
             key={label}

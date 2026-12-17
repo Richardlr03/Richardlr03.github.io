@@ -3,11 +3,13 @@ import { Disclosure } from '../components/Disclosure';
 import { Section } from '../components/Section';
 import { TagList } from '../components/TagList';
 import { experience } from '../data/content';
+import { experienceId, usesSkill, useSkill } from '../skillFocus';
 
 export function ExperienceSection() {
+  const { skill } = useSkill();
   return (
     <Section id="experience" heading="Experience">
-      <div className="relative flex flex-col gap-gutter-md md:gap-gutter-lg md:pl-gutter-xl">
+      <div className="focus-group relative flex flex-col gap-gutter-md md:gap-gutter-lg md:pl-gutter-xl">
         <span
           aria-hidden="true"
           className="absolute top-7 bottom-0 left-0 hidden w-px bg-linear-to-b from-primary via-outline-variant to-transparent md:block"
@@ -15,7 +17,8 @@ export function ExperienceSection() {
         {experience.map((job, i) => (
           <article
             key={job.company}
-            className="card card-interactive relative flex flex-col gap-gutter-sm p-gutter-md md:gap-gutter-md md:p-gutter-lg"
+            id={experienceId(job.company)}
+            className={`card card-interactive relative flex scroll-mt-24 flex-col gap-gutter-sm p-gutter-md md:gap-gutter-md md:p-gutter-lg ${usesSkill(job.tags, skill) ? 'ring-2 ring-primary' : ''}`}
           >
             <span
               aria-hidden="true"
@@ -31,7 +34,7 @@ export function ExperienceSection() {
               </p>
             </header>
             <p className="text-body-md text-pretty">{job.summary}</p>
-            <TagList items={job.tags} label="Technologies and skills" />
+            <TagList items={job.tags} label="Technologies and skills" highlight={skill} />
             {job.bullets.length > 0 && (
               <Disclosure showLabel="What I did" hideLabel="Show less">
                 <BulletList items={job.bullets} />

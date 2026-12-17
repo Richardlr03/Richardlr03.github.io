@@ -9,7 +9,7 @@ export function AwardsSection() {
         entries={awardYears.map(({ year, awards }) => ({
           label: year,
           content: (
-            <ul className="grid gap-gutter-sm md:grid-cols-2 md:gap-gutter-md">
+            <ul className="focus-group grid gap-gutter-sm md:grid-cols-2 md:gap-gutter-md">
               {awards.map((award) => (
                 <li key={award} className="card card-interactive p-gutter-md text-body-md text-pretty md:text-title-md">
                   {award}

@@ -208,3 +208,36 @@
     transform: none;
   }
 }
+
+/* Page-wide glow that follows the pointer (position set by usePageEffects). */
+.cursor-glow {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 400ms ease-out;
+  background: radial-gradient(
+    600px at var(--gx, 50%) var(--gy, 30%),
+    color-mix(in oklab, var(--color-primary) 9%, transparent),
+    transparent 80%
+  );
+}
+:root[data-pointer] .cursor-glow {
+  opacity: 1;
+}
+
+/* When one item in a list is hovered or focused, the others step back. */
+@media (hover: hover) {
+  .focus-group .card-interactive {
+    transition:
+      opacity 200ms ease-out,
+      border-color 200ms ease-out,
+      transform 200ms ease-out,
+      box-shadow 200ms ease-out;
+  }
+  .focus-group:has(.card-interactive:is(:hover, :focus-within))
+    .card-interactive:not(:is(:hover, :focus-within)) {
+    opacity: 0.5;
+  }
+}

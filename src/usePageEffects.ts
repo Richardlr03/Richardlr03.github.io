@@ -14,6 +14,23 @@ export function usePageEffects() {
     );
     document.querySelectorAll('[data-reveal]').forEach((el) => observer.observe(el));
 
+    // Page-wide glow: only for a real mouse or trackpad, batched to one update per frame.
+    const root = document.documentElement;
+    const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
+    let glowFrame = 0;
+    const onGlow = (e: PointerEvent) => {
+      if (!finePointer || glowFrame) return;
+      glowFrame = requestAnimationFrame(() => {
+        glowFrame = 0;
+        root.style.setProperty('--gx', `${e.clientX}px`);
+        root.style.setProperty('--gy', `${e.clientY}px`);
+        root.dataset.pointer = '';
+      });
+    };
+    const onLeave = () => delete root.dataset.pointer;
+    document.addEventListener('pointermove', onGlow, { passive: true });
+    document.documentElement.addEventListener('pointerleave', onLeave);
+
     const onMove = (e: PointerEvent) => {
       const card = (e.target as Element | null)?.closest?.<HTMLElement>('.card-interactive');
       if (!card) return;
@@ -26,6 +43,9 @@ export function usePageEffects() {
     return () => {
       observer.disconnect();
       document.removeEventListener('pointermove', onMove);
+      document.removeEventListener('pointermove', onGlow);
+      document.documentElement.removeEventListener('pointerleave', onLeave);
+      cancelAnimationFrame(glowFrame);
     };
   }, []);
 }

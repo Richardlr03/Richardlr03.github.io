@@ -172,7 +172,7 @@ function SocietyCard({ society }: { society: Society }) {
 export function LeadershipSection() {
   return (
     <Section id="leadership" heading="Leadership & Community">
-      <div className="grid items-start gap-gutter-md md:grid-cols-2 md:gap-gutter-lg">
+      <div className="focus-group grid items-start gap-gutter-md md:grid-cols-2 md:gap-gutter-lg">
         {societies.map((society) => (
           <SocietyCard key={society.short} society={society} />
         ))}
