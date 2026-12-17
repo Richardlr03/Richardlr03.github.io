@@ -1,10 +1,11 @@
+import { CodeforcesCard } from '../components/CodeforcesCard';
 import { RichText } from '../components/RichText';
 import { highlights } from '../data/content';
 
 export function Highlights() {
   return (
     <section aria-label="Highlights" data-reveal>
-      <ul className="focus-group grid gap-gutter-sm md:grid-cols-[repeat(auto-fit,minmax(13rem,1fr))] md:gap-gutter-md">
+      <ul data-stagger className="focus-group grid gap-gutter-sm md:grid-cols-[repeat(auto-fit,minmax(13rem,1fr))] md:gap-gutter-md">
         {highlights.map(({ value, label }) => (
           <li
             key={label}
@@ -22,6 +23,7 @@ export function Highlights() {
             </p>
           </li>
         ))}
+        <CodeforcesCard />
       </ul>
     </section>
   );

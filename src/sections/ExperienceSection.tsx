@@ -9,7 +9,7 @@ export function ExperienceSection() {
   const { skill } = useSkill();
   return (
     <Section id="experience" heading="Experience">
-      <div className="focus-group relative flex flex-col gap-gutter-md md:gap-gutter-lg md:pl-gutter-xl">
+      <div data-stagger className="focus-group relative flex flex-col gap-gutter-md md:gap-gutter-lg md:pl-gutter-xl">
         <span
           aria-hidden="true"
           className="absolute top-7 bottom-0 left-0 hidden w-px bg-linear-to-b from-primary via-outline-variant to-transparent md:block"

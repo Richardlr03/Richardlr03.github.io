@@ -8,7 +8,7 @@ interface Props {
 /** Vertical timeline with a date heading above each entry. */
 export function Timeline({ entries }: Props) {
   return (
-    <ol className="relative flex flex-col gap-gutter-lg pl-gutter-lg md:gap-gutter-xl md:pl-gutter-xl">
+    <ol data-stagger className="relative flex flex-col gap-gutter-lg pl-gutter-lg md:gap-gutter-xl md:pl-gutter-xl">
       <span
         aria-hidden="true"
         className="absolute top-2 bottom-0 left-0 w-px bg-linear-to-b from-primary via-outline-variant to-transparent"

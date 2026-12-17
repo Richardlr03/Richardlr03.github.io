@@ -87,7 +87,7 @@ export function SkillsSection() {
       <div aria-live="polite">
         <UsedIn />
       </div>
-      <div className="grid gap-gutter-md md:grid-cols-2 md:gap-gutter-lg">
+      <div data-stagger className="grid gap-gutter-md md:grid-cols-2 md:gap-gutter-lg">
         {skills.map(({ name, items }) => (
           <div key={name} className="flex flex-col gap-gutter-xs md:gap-gutter-sm">
             <h3 className="font-label text-label-sm text-on-surface-variant md:text-label-md">

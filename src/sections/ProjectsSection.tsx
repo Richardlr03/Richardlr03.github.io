@@ -8,7 +8,26 @@ import { projects, type Project } from '../data/content';
 function Preview({ project }: { project: Project }) {
   return (
     <div className="relative flex aspect-video items-center justify-center overflow-hidden border-b border-outline-variant bg-surface-container">
-      {project.image ? (
+      {project.image?.fullPage ? (
+        <>
+          {/* Full-length screenshot: scrolls from top to bottom while the card is hovered or focused. */}
+          <img
+            src={project.image.fullPage}
+            alt={project.image.alt}
+            width={960}
+            height={1369}
+            loading="lazy"
+            decoding="async"
+            className="size-full object-cover object-top transition-[object-position] duration-[4000ms] ease-in-out group-focus-within:object-bottom group-hover:object-bottom motion-reduce:group-focus-within:object-top motion-reduce:group-hover:object-top"
+          />
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute right-gutter-sm bottom-gutter-sm rounded-sm bg-surface/80 px-gutter-sm py-gutter-xs font-label text-label-sm text-primary opacity-100 transition-opacity group-hover:opacity-0 motion-reduce:hidden [@media(hover:none)]:hidden"
+          >
+            hover to scroll
+          </span>
+        </>
+      ) : project.image ? (
         <img
           src={project.image.src}
           alt={project.image.alt}
@@ -88,7 +107,7 @@ function ProjectCard({ project }: { project: Project }) {
 export function ProjectsSection() {
   return (
     <Section id="projects" heading="Projects">
-      <div className="focus-group grid gap-gutter-md md:grid-cols-2 md:gap-gutter-lg">
+      <div data-stagger className="focus-group grid gap-gutter-md md:grid-cols-2 md:gap-gutter-lg">
         {projects.map((project) => (
           <ProjectCard key={project.name} project={project} />
         ))}

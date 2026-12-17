@@ -13,6 +13,14 @@ export function usePageEffects() {
       { rootMargin: '0px 0px -10% 0px' },
     );
     document.querySelectorAll('[data-reveal]').forEach((el) => observer.observe(el));
+    // Number each item in a staggered list so the CSS can delay it.
+    document
+      .querySelectorAll('[data-stagger]')
+      .forEach((list) =>
+        [...list.children].forEach((item, i) =>
+          (item as HTMLElement).style.setProperty('--i', String(i)),
+        ),
+      );
 
     // Page-wide glow: only for a real mouse or trackpad, batched to one update per frame.
     const root = document.documentElement;

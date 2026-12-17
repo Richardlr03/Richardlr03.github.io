@@ -31,7 +31,8 @@ export interface Project {
   /** The first link is shown as the primary button. */
   links: { label: string; url: string }[];
   /** Real screenshot in /public, e.g. { src: '/votora.webp', alt: '...' }. */
-  image?: { src: string; alt: string };
+  /** fullPage: optional full-length screenshot that scrolls on hover. */
+  image?: { src: string; alt: string; fullPage?: string };
   tags: string[];
 }
 
@@ -89,6 +90,8 @@ export const identity = {
   status: 'Co-President @ SYNCS · President @ SCPC',
   github: 'https://github.com/Richardlr03',
   linkedin: 'https://linkedin.com/in/li-zhang-tam/',
+  /** The live rating is fetched from the public Codeforces API. */
+  codeforces: { handle: 'Richardlr03', url: 'https://codeforces.com/profile/Richardlr03' },
 };
 
 /** Public copy only: it must never contain a phone number or email address. */
@@ -159,7 +162,7 @@ export const projects: Project[] = [
       { label: 'Live', url: 'https://www.votora.me/' },
       { label: 'Code', url: 'https://github.com/Richardlr03/Votora' },
     ],
-    image: { src: '/votora.webp', alt: 'Votora home page' },
+    image: { src: '/votora.webp', alt: 'Votora home page', fullPage: '/votora-full.webp' },
     tags: ['Python', 'Flask', 'MySQL', 'Bootstrap', 'JavaScript', 'Render'],
   },
   {

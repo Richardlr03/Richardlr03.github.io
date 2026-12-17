@@ -12,6 +12,7 @@
 - Links:
   - GitHub: https://github.com/Richardlr03
   - LinkedIn: https://linkedin.com/in/li-zhang-tam/
+  - Codeforces: Richardlr03 (https://codeforces.com/profile/Richardlr03). The site shows the live rating from the Codeforces API.
   - CV: /cv.pdf (public version, without phone/email)
 
 ## Highlights (stat cards)
